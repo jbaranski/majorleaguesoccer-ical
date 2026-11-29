@@ -7142,13 +7142,13 @@ DESCRIPTION:MLS - Cup Playoffs\n\nReal Salt Lake 0 - Vancouver Whitecaps F
 LOCATION:America First Field\, Sandy\, UT
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Houston Dynamo FC vs. San Jose Earthquakes
+SUMMARY:Houston Dynamo FC* vs. San Jose Earthquakes
 DTSTART:20261128T193000Z
 DTEND:20261128T213000Z
 DTSTAMP:20261128T193000Z
 UID:MLS-MAT-000AD6
-DESCRIPTION:MLS - Cup Playoffs\n\nHouston Dynamo FC vs. San Jose Earthquak
- es
+DESCRIPTION:MLS - Cup Playoffs\n\nHouston Dynamo FC 3 - San Jose Earthquak
+ es 2
 LOCATION:Shell Energy Stadium\, Houston\, TX
 END:VEVENT
 BEGIN:VEVENT
@@ -7180,12 +7180,12 @@ DESCRIPTION:MLS - Cup Playoffs\n\nPhiladelphia Union vs. New England Revol
 LOCATION:Subaru Park\, Chester\, PA
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Charlotte FC vs. Chicago Fire FC
+SUMMARY:Charlotte FC* vs. Chicago Fire FC
 DTSTART:20261128T173000Z
 DTEND:20261128T193000Z
 DTSTAMP:20261128T173000Z
 UID:MLS-MAT-000ADI
-DESCRIPTION:MLS - Cup Playoffs\n\nCharlotte FC vs. Chicago Fire FC
+DESCRIPTION:MLS - Cup Playoffs\n\nCharlotte FC 2 - Chicago Fire FC 1
 LOCATION:Bank of America Stadium\, Charlotte\, NC
 END:VEVENT
 BEGIN:VEVENT
@@ -7207,19 +7207,10 @@ DESCRIPTION:MLS - Cup Playoffs\n\nLos Angeles FC vs. St. Louis City SC
 LOCATION:BMO Stadium\, Los Angeles\, CA
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:FC Dallas vs. Portland Timbers
-DTSTART:20261203T010000Z
-DTEND:20261203T030000Z
-DTSTAMP:20261203T010000Z
-UID:MLS-MAT-000ACW
-DESCRIPTION:MLS - Cup Playoffs\n\nFC Dallas vs. Portland Timbers
-LOCATION:Toyota Stadium\, Frisco\, TX
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:St. Louis City SC vs. Los Angeles FC
-DTSTART:20261203T010000Z
-DTEND:20261203T030000Z
-DTSTAMP:20261203T010000Z
+DTSTART:20261203T013000Z
+DTEND:20261203T033000Z
+DTSTAMP:20261203T013000Z
 UID:MLS-MAT-000AD0
 DESCRIPTION:MLS - Cup Playoffs\n\nSt. Louis City SC vs. Los Angeles FC
 LOCATION:Energizer Park\, St. Louis\, MO
@@ -7245,12 +7236,12 @@ DESCRIPTION:MLS - Cup Playoffs\n\nNew England Revolution vs. Philadelphia
 LOCATION:Gillette Stadium\, Foxborough\, MA
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:TBC Home vs. TBC Away
+SUMMARY:FC Dallas vs. TBC Away
 DTSTART:20261205T170000Z
 DTEND:20261205T190000Z
 DTSTAMP:20261205T170000Z
 UID:MLS-MAT-000ADL
-DESCRIPTION:MLS - Cup Playoffs\n\nTBC Home vs. TBC Away
+DESCRIPTION:MLS - Cup Playoffs\n\nFC Dallas vs. TBC Away
 LOCATION:TBC\, unknown
 END:VEVENT
 BEGIN:VEVENT
