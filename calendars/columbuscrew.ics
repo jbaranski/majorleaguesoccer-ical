@@ -412,12 +412,12 @@ DESCRIPTION:MLS - Cup Playoffs\n\nInter Miami CF 0 - Columbus Crew 3
 LOCATION:Nu Stadium\, Miami\, FL
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Columbus Crew vs. Inter Miami CF
+SUMMARY:Columbus Crew* vs. Inter Miami CF
 DTSTART:20261128T010000Z
 DTEND:20261128T030000Z
 DTSTAMP:20261128T010000Z
 UID:MLS-MAT-000ADC
-DESCRIPTION:MLS - Cup Playoffs\n\nColumbus Crew vs. Inter Miami CF
+DESCRIPTION:MLS - Cup Playoffs\n\nColumbus Crew 1 - Inter Miami CF 0
 LOCATION:ScottsMiracle-Gro Field\, Columbus\, OH
 END:VEVENT
 BEGIN:VEVENT

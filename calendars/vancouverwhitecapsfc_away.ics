@@ -228,13 +228,13 @@ DESCRIPTION:MLS - Regular Season\n\nCF Montreal 0 - Vancouver Whitecaps FC
 LOCATION:Stade Saputo\, Montréal\, QC
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Real Salt Lake vs. Vancouver Whitecaps FC
+SUMMARY:Real Salt Lake vs. Vancouver Whitecaps FC*
 DTSTART:20261128T031500Z
 DTEND:20261128T051500Z
 DTSTAMP:20261128T031500Z
 UID:MLS-MAT-000ACS
-DESCRIPTION:MLS - Cup Playoffs\n\nReal Salt Lake vs. Vancouver Whitecaps F
- C
+DESCRIPTION:MLS - Cup Playoffs\n\nReal Salt Lake 0 - Vancouver Whitecaps F
+ C 1
 LOCATION:America First Field\, Sandy\, UT
 END:VEVENT
 END:VCALENDAR
