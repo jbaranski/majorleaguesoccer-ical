@@ -7152,12 +7152,12 @@ DESCRIPTION:MLS - Cup Playoffs\n\nHouston Dynamo FC 3 - San Jose Earthquak
 LOCATION:Shell Energy Stadium\, Houston\, TX
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:FC Cincinnati vs. Nashville SC
+SUMMARY:FC Cincinnati* vs. Nashville SC
 DTSTART:20261128T233000Z
 DTEND:20261129T013000Z
 DTSTAMP:20261128T233000Z
 UID:MLS-MAT-000AD9
-DESCRIPTION:MLS - Cup Playoffs\n\nFC Cincinnati vs. Nashville SC
+DESCRIPTION:MLS - Cup Playoffs\n\nFC Cincinnati 1 - Nashville SC 0
 LOCATION:TQL Stadium\, Cincinnati\, OH
 END:VEVENT
 BEGIN:VEVENT
@@ -7170,13 +7170,13 @@ DESCRIPTION:MLS - Cup Playoffs\n\nColumbus Crew 1 - Inter Miami CF 0
 LOCATION:ScottsMiracle-Gro Field\, Columbus\, OH
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Philadelphia Union vs. New England Revolution
+SUMMARY:Philadelphia Union* vs. New England Revolution
 DTSTART:20261128T213000Z
 DTEND:20261128T233000Z
 DTSTAMP:20261128T213000Z
 UID:MLS-MAT-000ADF
-DESCRIPTION:MLS - Cup Playoffs\n\nPhiladelphia Union vs. New England Revol
- ution
+DESCRIPTION:MLS - Cup Playoffs\n\nPhiladelphia Union 1 - New England Revol
+ ution 0
 LOCATION:Subaru Park\, Chester\, PA
 END:VEVENT
 BEGIN:VEVENT
@@ -7189,21 +7189,22 @@ DESCRIPTION:MLS - Cup Playoffs\n\nCharlotte FC 2 - Chicago Fire FC 1
 LOCATION:Bank of America Stadium\, Charlotte\, NC
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Portland Timbers vs. FC Dallas
+SUMMARY:Portland Timbers vs. FC Dallas*
 DTSTART:20261129T034500Z
 DTEND:20261129T054500Z
 DTSTAMP:20261129T034500Z
 UID:MLS-MAT-000ACV
-DESCRIPTION:MLS - Cup Playoffs\n\nPortland Timbers vs. FC Dallas
+DESCRIPTION:MLS - Cup Playoffs\n\nPortland Timbers 2 (penalties: 3) - FC D
+ allas 2 (penalties: 5)
 LOCATION:Providence Park\, Portland\, OR
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Los Angeles FC vs. St. Louis City SC
+SUMMARY:Los Angeles FC* vs. St. Louis City SC
 DTSTART:20261129T013000Z
 DTEND:20261129T033000Z
 DTSTAMP:20261129T013000Z
 UID:MLS-MAT-000ACZ
-DESCRIPTION:MLS - Cup Playoffs\n\nLos Angeles FC vs. St. Louis City SC
+DESCRIPTION:MLS - Cup Playoffs\n\nLos Angeles FC 4 - St. Louis City SC 1
 LOCATION:BMO Stadium\, Los Angeles\, CA
 END:VEVENT
 BEGIN:VEVENT

@@ -362,12 +362,13 @@ DESCRIPTION:MLS - Cup Playoffs\n\nFC Dallas 3 - Portland Timbers 0
 LOCATION:Toyota Stadium\, Frisco\, TX
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Portland Timbers vs. FC Dallas
+SUMMARY:Portland Timbers vs. FC Dallas*
 DTSTART:20261129T034500Z
 DTEND:20261129T054500Z
 DTSTAMP:20261129T034500Z
 UID:MLS-MAT-000ACV
-DESCRIPTION:MLS - Cup Playoffs\n\nPortland Timbers vs. FC Dallas
+DESCRIPTION:MLS - Cup Playoffs\n\nPortland Timbers 2 (penalties: 3) - FC D
+ allas 2 (penalties: 5)
 LOCATION:Providence Park\, Portland\, OR
 END:VEVENT
 BEGIN:VEVENT

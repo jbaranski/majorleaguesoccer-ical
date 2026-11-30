@@ -410,13 +410,13 @@ DESCRIPTION:MLS - Cup Playoffs\n\nNew England Revolution 2 - Philadelphia
 LOCATION:Gillette Stadium\, Foxborough\, MA
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Philadelphia Union vs. New England Revolution
+SUMMARY:Philadelphia Union* vs. New England Revolution
 DTSTART:20261128T213000Z
 DTEND:20261128T233000Z
 DTSTAMP:20261128T213000Z
 UID:MLS-MAT-000ADF
-DESCRIPTION:MLS - Cup Playoffs\n\nPhiladelphia Union vs. New England Revol
- ution
+DESCRIPTION:MLS - Cup Playoffs\n\nPhiladelphia Union 1 - New England Revol
+ ution 0
 LOCATION:Subaru Park\, Chester\, PA
 END:VEVENT
 BEGIN:VEVENT
