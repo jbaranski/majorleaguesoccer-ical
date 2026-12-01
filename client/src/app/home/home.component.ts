@@ -12,7 +12,7 @@ const specialCalendars: Record<string, string> = {
   templateUrl: './home.component.html'
 })
 export class HomeComponent {
-  readonly lastUpdated = '2026-11-30T06:03:17Z';
+  readonly lastUpdated = '2026-12-01T00:57:32Z';
   readonly teams = [
     'All MLS Fixtures',
     'All MLS Cup Playoffs Fixtures',
