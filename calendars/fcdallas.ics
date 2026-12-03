@@ -372,12 +372,12 @@ DESCRIPTION:MLS - Cup Playoffs\n\nPortland Timbers 2 (penalties: 3) - FC D
 LOCATION:Providence Park\, Portland\, OR
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:FC Dallas vs. TBC Away
+SUMMARY:FC Dallas vs. St. Louis City SC
 DTSTART:20261206T203000Z
 DTEND:20261206T223000Z
 DTSTAMP:20261206T203000Z
 UID:MLS-MAT-000ADL
-DESCRIPTION:MLS - Cup Playoffs\n\nFC Dallas vs. TBC Away
+DESCRIPTION:MLS - Cup Playoffs\n\nFC Dallas vs. St. Louis City SC
 LOCATION:Toyota Stadium\, Frisco\, TX
 END:VEVENT
 END:VCALENDAR

@@ -219,4 +219,13 @@ DESCRIPTION:MLS - Cup Playoffs\n\nNew England Revolution vs. Philadelphia
  Union
 LOCATION:Gillette Stadium\, Foxborough\, MA
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:New England Revolution vs. Columbus Crew
+DTSTART:20261206T003000Z
+DTEND:20261206T023000Z
+DTSTAMP:20261206T003000Z
+UID:MLS-MAT-000ADN
+DESCRIPTION:MLS - Cup Playoffs\n\nNew England Revolution vs. Columbus Crew
+LOCATION:Gillette Stadium\, Foxborough\, MA
+END:VEVENT
 END:VCALENDAR

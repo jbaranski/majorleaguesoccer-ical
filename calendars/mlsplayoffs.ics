@@ -210,21 +210,22 @@ DESCRIPTION:MLS - Cup Playoffs\n\nNew England Revolution vs. Philadelphia
 LOCATION:Gillette Stadium\, Foxborough\, MA
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Vancouver Whitecaps FC vs. TBC Away
+SUMMARY:Vancouver Whitecaps FC vs. San Jose Earthquakes
 DTSTART:20261206T233000Z
 DTEND:20261207T013000Z
 DTSTAMP:20261206T233000Z
 UID:MLS-MAT-000ADK
-DESCRIPTION:MLS - Cup Playoffs\n\nVancouver Whitecaps FC vs. TBC Away
+DESCRIPTION:MLS - Cup Playoffs\n\nVancouver Whitecaps FC vs. San Jose Eart
+ hquakes
 LOCATION:BC Place\, Vancouver\, BC
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:FC Dallas vs. TBC Away
+SUMMARY:FC Dallas vs. St. Louis City SC
 DTSTART:20261206T203000Z
 DTEND:20261206T223000Z
 DTSTAMP:20261206T203000Z
 UID:MLS-MAT-000ADL
-DESCRIPTION:MLS - Cup Playoffs\n\nFC Dallas vs. TBC Away
+DESCRIPTION:MLS - Cup Playoffs\n\nFC Dallas vs. St. Louis City SC
 LOCATION:Toyota Stadium\, Frisco\, TX
 END:VEVENT
 BEGIN:VEVENT
@@ -237,13 +238,13 @@ DESCRIPTION:MLS - Cup Playoffs\n\nCharlotte FC vs. FC Cincinnati
 LOCATION:Bank of America Stadium\, Charlotte\, NC
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:TBC Home vs. Columbus Crew
+SUMMARY:New England Revolution vs. Columbus Crew
 DTSTART:20261206T003000Z
 DTEND:20261206T023000Z
 DTSTAMP:20261206T003000Z
 UID:MLS-MAT-000ADN
-DESCRIPTION:MLS - Cup Playoffs\n\nTBC Home vs. Columbus Crew
-LOCATION:TBC\, unknown
+DESCRIPTION:MLS - Cup Playoffs\n\nNew England Revolution vs. Columbus Crew
+LOCATION:Gillette Stadium\, Foxborough\, MA
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:TBC Home vs. TBC Away
