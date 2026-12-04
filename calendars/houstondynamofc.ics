@@ -383,13 +383,13 @@ DESCRIPTION:MLS - Cup Playoffs\n\nHouston Dynamo FC 3 - San Jose Earthquak
 LOCATION:Shell Energy Stadium\, Houston\, TX
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:San Jose Earthquakes vs. Houston Dynamo FC
+SUMMARY:San Jose Earthquakes* vs. Houston Dynamo FC
 DTSTART:20261203T030000Z
 DTEND:20261203T050000Z
 DTSTAMP:20261203T030000Z
 UID:MLS-MAT-000AD7
-DESCRIPTION:MLS - Cup Playoffs\n\nSan Jose Earthquakes vs. Houston Dynamo 
- FC
+DESCRIPTION:MLS - Cup Playoffs\n\nSan Jose Earthquakes 3 - Houston Dynamo 
+ FC 1
 LOCATION:PayPal Park\, San Jose\, CA
 END:VEVENT
 END:VCALENDAR
