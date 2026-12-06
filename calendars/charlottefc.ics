@@ -410,4 +410,13 @@ UID:MLS-MAT-000ADM
 DESCRIPTION:MLS - Cup Playoffs\n\nCharlotte FC vs. FC Cincinnati
 LOCATION:Bank of America Stadium\, Charlotte\, NC
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:New England Revolution vs. Charlotte FC
+DTSTART:20261212T233000Z
+DTEND:20261213T013000Z
+DTSTAMP:20261212T233000Z
+UID:MLS-MAT-000ADP
+DESCRIPTION:MLS - Cup Playoffs\n\nNew England Revolution vs. Charlotte FC
+LOCATION:Gillette Stadium\, Foxborough\, MA
+END:VEVENT
 END:VCALENDAR
