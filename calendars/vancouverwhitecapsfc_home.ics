@@ -255,4 +255,14 @@ DESCRIPTION:MLS - Cup Playoffs\n\nVancouver Whitecaps FC vs. San Jose Eart
  hquakes
 LOCATION:BC Place\, Vancouver\, BC
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Vancouver Whitecaps FC vs. St. Louis City SC
+DTSTART:20261213T020000Z
+DTEND:20261213T040000Z
+DTSTAMP:20261213T020000Z
+UID:MLS-MAT-000ADO
+DESCRIPTION:MLS - Cup Playoffs\n\nVancouver Whitecaps FC vs. St. Louis Cit
+ y SC
+LOCATION:BC Place\, Vancouver\, BC
+END:VEVENT
 END:VCALENDAR

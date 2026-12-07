@@ -421,12 +421,13 @@ DESCRIPTION:MLS - Cup Playoffs\n\nColumbus Crew 1 - Inter Miami CF 0
 LOCATION:ScottsMiracle-Gro Field\, Columbus\, OH
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:New England Revolution vs. Columbus Crew
+SUMMARY:New England Revolution* vs. Columbus Crew
 DTSTART:20261206T003000Z
 DTEND:20261206T023000Z
 DTSTAMP:20261206T003000Z
 UID:MLS-MAT-000ADN
-DESCRIPTION:MLS - Cup Playoffs\n\nNew England Revolution vs. Columbus Crew
+DESCRIPTION:MLS - Cup Playoffs\n\nNew England Revolution 2 - Columbus Crew
+  1
 LOCATION:Gillette Stadium\, Foxborough\, MA
 END:VEVENT
 END:VCALENDAR

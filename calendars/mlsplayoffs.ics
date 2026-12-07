@@ -238,12 +238,13 @@ DESCRIPTION:MLS - Cup Playoffs\n\nCharlotte FC vs. FC Cincinnati
 LOCATION:Bank of America Stadium\, Charlotte\, NC
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:New England Revolution vs. Columbus Crew
+SUMMARY:New England Revolution* vs. Columbus Crew
 DTSTART:20261206T003000Z
 DTEND:20261206T023000Z
 DTSTAMP:20261206T003000Z
 UID:MLS-MAT-000ADN
-DESCRIPTION:MLS - Cup Playoffs\n\nNew England Revolution vs. Columbus Crew
+DESCRIPTION:MLS - Cup Playoffs\n\nNew England Revolution 2 - Columbus Crew
+  1
 LOCATION:Gillette Stadium\, Foxborough\, MA
 END:VEVENT
 BEGIN:VEVENT
@@ -256,13 +257,14 @@ DESCRIPTION:MLS - Cup Playoffs\n\nNew England Revolution vs. Charlotte FC
 LOCATION:Gillette Stadium\, Foxborough\, MA
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:TBC Home vs. TBC Away
+SUMMARY:Vancouver Whitecaps FC vs. St. Louis City SC
 DTSTART:20261213T020000Z
 DTEND:20261213T040000Z
 DTSTAMP:20261213T020000Z
 UID:MLS-MAT-000ADO
-DESCRIPTION:MLS - Cup Playoffs\n\nTBC Home vs. TBC Away
-LOCATION:TBC\, unknown
+DESCRIPTION:MLS - Cup Playoffs\n\nVancouver Whitecaps FC vs. St. Louis Cit
+ y SC
+LOCATION:BC Place\, Vancouver\, BC
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:TBC Home vs. TBC Away
