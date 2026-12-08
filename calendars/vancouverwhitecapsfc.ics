@@ -473,13 +473,13 @@ DESCRIPTION:MLS - Cup Playoffs\n\nReal Salt Lake 0 - Vancouver Whitecaps F
 LOCATION:America First Field\, Sandy\, UT
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Vancouver Whitecaps FC vs. San Jose Earthquakes
+SUMMARY:Vancouver Whitecaps FC* vs. San Jose Earthquakes
 DTSTART:20261206T233000Z
 DTEND:20261207T013000Z
 DTSTAMP:20261206T233000Z
 UID:MLS-MAT-000ADK
-DESCRIPTION:MLS - Cup Playoffs\n\nVancouver Whitecaps FC vs. San Jose Eart
- hquakes
+DESCRIPTION:MLS - Cup Playoffs\n\nVancouver Whitecaps FC 4 - San Jose Eart
+ hquakes 2
 LOCATION:BC Place\, Vancouver\, BC
 END:VEVENT
 BEGIN:VEVENT

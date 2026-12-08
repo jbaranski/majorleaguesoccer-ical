@@ -428,12 +428,12 @@ DESCRIPTION:MLS - Cup Playoffs\n\nSt. Louis City SC 1 - Los Angeles FC 0
 LOCATION:Energizer Park\, St. Louis\, MO
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:FC Dallas vs. St. Louis City SC
+SUMMARY:FC Dallas vs. St. Louis City SC*
 DTSTART:20261206T204500Z
 DTEND:20261206T224500Z
 DTSTAMP:20261206T204500Z
 UID:MLS-MAT-000ADL
-DESCRIPTION:MLS - Cup Playoffs\n\nFC Dallas vs. St. Louis City SC
+DESCRIPTION:MLS - Cup Playoffs\n\nFC Dallas 0 - St. Louis City SC 2
 LOCATION:Toyota Stadium\, Frisco\, TX
 END:VEVENT
 BEGIN:VEVENT
