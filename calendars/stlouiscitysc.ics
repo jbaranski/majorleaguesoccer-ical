@@ -437,13 +437,13 @@ DESCRIPTION:MLS - Cup Playoffs\n\nFC Dallas 0 - St. Louis City SC 2
 LOCATION:Toyota Stadium\, Frisco\, TX
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Vancouver Whitecaps FC vs. St. Louis City SC
+SUMMARY:Vancouver Whitecaps FC* vs. St. Louis City SC
 DTSTART:20261213T020000Z
 DTEND:20261213T040000Z
 DTSTAMP:20261213T020000Z
 UID:MLS-MAT-000ADO
-DESCRIPTION:MLS - Cup Playoffs\n\nVancouver Whitecaps FC vs. St. Louis Cit
- y SC
+DESCRIPTION:MLS - Cup Playoffs\n\nVancouver Whitecaps FC 2 - St. Louis Cit
+ y SC 0
 LOCATION:BC Place\, Vancouver\, BC
 END:VEVENT
 END:VCALENDAR

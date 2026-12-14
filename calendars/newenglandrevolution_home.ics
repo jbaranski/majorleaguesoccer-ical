@@ -230,21 +230,13 @@ DESCRIPTION:MLS - Cup Playoffs\n\nNew England Revolution 2 - Columbus Crew
 LOCATION:Gillette Stadium\, Foxborough\, MA
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:New England Revolution vs. Charlotte FC
+SUMMARY:New England Revolution* vs. Charlotte FC
 DTSTART:20261212T233000Z
 DTEND:20261213T013000Z
 DTSTAMP:20261212T233000Z
 UID:MLS-MAT-000ADP
-DESCRIPTION:MLS - Cup Playoffs\n\nNew England Revolution vs. Charlotte FC
+DESCRIPTION:MLS - Cup Playoffs\n\nNew England Revolution 2 - Charlotte FC 
+ 0
 LOCATION:Gillette Stadium\, Foxborough\, MA
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:New England Revolution vs. TBC Away
-DTSTART:20261218T170000Z
-DTEND:20261218T190000Z
-DTSTAMP:20261218T170000Z
-UID:MLS-MAT-000ABL
-DESCRIPTION:MLS - Cup Playoffs\n\nNew England Revolution vs. TBC Away
-LOCATION:TBC\, unknown
 END:VEVENT
 END:VCALENDAR

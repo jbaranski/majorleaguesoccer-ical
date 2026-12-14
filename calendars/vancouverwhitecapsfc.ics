@@ -483,13 +483,23 @@ DESCRIPTION:MLS - Cup Playoffs\n\nVancouver Whitecaps FC 4 - San Jose Eart
 LOCATION:BC Place\, Vancouver\, BC
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Vancouver Whitecaps FC vs. St. Louis City SC
+SUMMARY:Vancouver Whitecaps FC* vs. St. Louis City SC
 DTSTART:20261213T020000Z
 DTEND:20261213T040000Z
 DTSTAMP:20261213T020000Z
 UID:MLS-MAT-000ADO
-DESCRIPTION:MLS - Cup Playoffs\n\nVancouver Whitecaps FC vs. St. Louis Cit
- y SC
+DESCRIPTION:MLS - Cup Playoffs\n\nVancouver Whitecaps FC 2 - St. Louis Cit
+ y SC 0
+LOCATION:BC Place\, Vancouver\, BC
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Vancouver Whitecaps FC vs. New England Revolution
+DTSTART:20261219T020000Z
+DTEND:20261219T040000Z
+DTSTAMP:20261219T020000Z
+UID:MLS-MAT-000ABL
+DESCRIPTION:MLS - Cup Playoffs\n\nVancouver Whitecaps FC vs. New England R
+ evolution
 LOCATION:BC Place\, Vancouver\, BC
 END:VEVENT
 END:VCALENDAR

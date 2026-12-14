@@ -184,12 +184,13 @@ DESCRIPTION:MLS - Cup Playoffs\n\nChicago Fire FC 1 - Charlotte FC 2
 LOCATION:SeatGeek Stadium\, Bridgeview\, IL
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:New England Revolution vs. Charlotte FC
+SUMMARY:New England Revolution* vs. Charlotte FC
 DTSTART:20261212T233000Z
 DTEND:20261213T013000Z
 DTSTAMP:20261212T233000Z
 UID:MLS-MAT-000ADP
-DESCRIPTION:MLS - Cup Playoffs\n\nNew England Revolution vs. Charlotte FC
+DESCRIPTION:MLS - Cup Playoffs\n\nNew England Revolution 2 - Charlotte FC 
+ 0
 LOCATION:Gillette Stadium\, Foxborough\, MA
 END:VEVENT
 END:VCALENDAR
