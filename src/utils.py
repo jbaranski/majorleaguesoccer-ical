@@ -10,6 +10,7 @@ TEAMS_FIX = {
     "Minnesota United FC": "Minnesota United",
     "San Diego Football Club": "San Diego FC",
     "New York City Football Club": "New York City FC",
+    "Red Bull New York": "New York Red Bulls",
 
     "Curaçao": "Curacao",
     "Türkiye": "Turkiye"
