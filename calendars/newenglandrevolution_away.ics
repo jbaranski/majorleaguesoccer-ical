@@ -3,200 +3,80 @@ VERSION:2.0
 PRODID:mlscalendar.jeffsoftware.com
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALDESC:All New England Revolution away fixtures for 2026 season
+X-WR-CALDESC:All New England Revolution away fixtures for 2027 season
 X-WR-CALNAME:New England Revolution away
 URL:https://raw.githubusercontent.com/jbaranski/majorleaguesoccer-ical/ref
  s/heads/main/calendars/newenglandrevolution_away.ics
 X-MICROSOFT-CALSCALE:GREGORIAN
 X-PUBLISHED-TTL:PT6H
-X-WR-RELCALID:newenglandrevolution_away-2026
+X-WR-RELCALID:newenglandrevolution_away-2027
 BEGIN:VEVENT
-SUMMARY:Nashville SC* vs. New England Revolution
-DTSTART:20260222T013000Z
-DTEND:20260222T033000Z
-DTSTAMP:20260222T013000Z
-UID:MLS-MAT-0009B9
-DESCRIPTION:MLS - Regular Season\n\nNashville SC 4 - New England Revolutio
- n 1
-LOCATION:GEODIS Park\, Nashville\, TN
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Red Bull New York* vs. New England Revolution
-DTSTART:20260228T193000Z
-DTEND:20260228T213000Z
-DTSTAMP:20260228T193000Z
-UID:MLS-MAT-0009BQ
-DESCRIPTION:MLS - Regular Season\n\nRed Bull New York 1 - New England Revo
- lution 0
-LOCATION:Sports Illustrated Stadium\, Harrison\, NJ
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:St. Louis City SC* vs. New England Revolution
-DTSTART:20260322T003000Z
-DTEND:20260322T023000Z
-DTSTAMP:20260322T003000Z
-UID:MLS-MAT-0009CZ
-DESCRIPTION:MLS - Regular Season\n\nSt. Louis City SC 3 - New England Revo
- lution 1
-LOCATION:Energizer Park\, St. Louis\, MO
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Atlanta United vs. New England Revolution*
-DTSTART:20260422T234500Z
-DTEND:20260423T014500Z
-DTSTAMP:20260422T234500Z
-UID:MLS-MAT-0009EF
-DESCRIPTION:MLS - Regular Season\n\nAtlanta United 1 - New England Revolut
- ion 2
-LOCATION:Mercedes-Benz Stadium\, Atlanta\, GA
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Inter Miami CF* vs. New England Revolution*
-DTSTART:20260425T233000Z
-DTEND:20260426T013000Z
-DTSTAMP:20260425T233000Z
-UID:MLS-MAT-0009EV
-DESCRIPTION:MLS - Regular Season\n\nInter Miami CF 1 - New England Revolut
- ion 1
-LOCATION:Nu Stadium\, Miami\, FL
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Charlotte FC* vs. New England Revolution
-DTSTART:20260523T233000Z
-DTEND:20260524T013000Z
-DTSTAMP:20260523T233000Z
-UID:MLS-MAT-0009GS
-DESCRIPTION:MLS - Regular Season\n\nCharlotte FC 1 - New England Revolutio
- n 0
-LOCATION:Bank of America Stadium\, Charlotte\, NC
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:CF Montreal* vs. New England Revolution*
-DTSTART:20260801T233000Z
-DTEND:20260802T013000Z
-DTSTAMP:20260801T233000Z
-UID:MLS-MAT-0009IG
-DESCRIPTION:MLS - Regular Season\n\nCF Montreal 2 - New England Revolution
-  2
-LOCATION:Stade Saputo\, Montréal\, QC
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Toronto FC* vs. New England Revolution
-DTSTART:20260815T233000Z
-DTEND:20260816T013000Z
-DTSTAMP:20260815T233000Z
-UID:MLS-MAT-0009IX
-DESCRIPTION:MLS - Regular Season\n\nToronto FC 2 - New England Revolution 
- 1
-LOCATION:BMO Field\, Toronto\, ON
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:D.C. United vs. New England Revolution*
-DTSTART:20260819T233000Z
-DTEND:20260820T013000Z
-DTSTAMP:20260819T233000Z
-UID:MLS-MAT-0009J4
-DESCRIPTION:MLS - Regular Season\n\nD.C. United 0 - New England Revolution
-  3
-LOCATION:Audi Field\, Washington D.C.
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Columbus Crew vs. New England Revolution*
-DTSTART:20260830T203000Z
-DTEND:20260830T223000Z
-DTSTAMP:20260830T203000Z
-UID:MLS-MAT-0009JX
-DESCRIPTION:MLS - Regular Season\n\nColumbus Crew 1 - New England Revoluti
- on 3
-LOCATION:ScottsMiracle-Gro Field\, Columbus\, OH
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:LA Galaxy* vs. New England Revolution
-DTSTART:20260906T013000Z
-DTEND:20260906T033000Z
-DTSTAMP:20260906T013000Z
-UID:MLS-MAT-0009KG
-DESCRIPTION:MLS - Regular Season\n\nLA Galaxy 2 - New England Revolution 1
-LOCATION:Dignity Health Sports Park\, Carson\, CA
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:New York City FC vs. New England Revolution*
-DTSTART:20260910T000000Z
-DTEND:20260910T020000Z
-DTSTAMP:20260910T000000Z
-UID:MLS-MAT-0009KX
-DESCRIPTION:MLS - Regular Season\n\nNew York City FC 1 - New England Revol
- ution 2
-LOCATION:Citi Field\, Flushing\, NY
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Chicago Fire FC vs. New England Revolution*
-DTSTART:20260913T213000Z
-DTEND:20260913T233000Z
-DTSTAMP:20260913T213000Z
-UID:MLS-MAT-0009LG
-DESCRIPTION:MLS - Regular Season\n\nChicago Fire FC 1 - New England Revolu
- tion 2
-LOCATION:Soldier Field\, Chicago\, IL
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Real Salt Lake* vs. New England Revolution
-DTSTART:20260927T013000Z
-DTEND:20260927T033000Z
-DTSTAMP:20260927T013000Z
-UID:MLS-MAT-0009M9
-DESCRIPTION:MLS - Regular Season\n\nReal Salt Lake 3 - New England Revolut
- ion 0
-LOCATION:America First Field\, Sandy\, UT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:FC Cincinnati vs. New England Revolution*
-DTSTART:20261014T233000Z
-DTEND:20261015T013000Z
-DTSTAMP:20261014T233000Z
-UID:MLS-MAT-0009MT
-DESCRIPTION:MLS - Regular Season\n\nFC Cincinnati 2 - New England Revoluti
- on 3
-LOCATION:TQL Stadium\, Cincinnati\, OH
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Philadelphia Union vs. New England Revolution*
-DTSTART:20261024T233000Z
-DTEND:20261025T013000Z
-DTSTAMP:20261024T233000Z
-UID:MLS-MAT-0009NW
-DESCRIPTION:MLS - Regular Season\n\nPhiladelphia Union 1 - New England Rev
- olution 2
-LOCATION:Subaru Park\, Chester\, PA
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Orlando City* vs. New England Revolution
-DTSTART:20261107T210000Z
-DTEND:20261107T230000Z
-DTSTAMP:20261107T210000Z
-UID:MLS-MAT-0009P4
-DESCRIPTION:MLS - Regular Season\n\nOrlando City 1 - New England Revolutio
- n 0
+SUMMARY:Orlando City vs. New England Revolution
+DTSTART:20270221T000000Z
+DTEND:20270221T020000Z
+DTSTAMP:20270221T000000Z
+UID:MLS-MAT-000AI1
+DESCRIPTION:MLS - Regular Season\n\nOrlando City vs. New England Revolutio
+ n
 LOCATION:Inter.co Stadium\, Orlando\, FL
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Philadelphia Union* vs. New England Revolution
-DTSTART:20261128T213000Z
-DTEND:20261128T233000Z
-DTSTAMP:20261128T213000Z
-UID:MLS-MAT-000ADF
-DESCRIPTION:MLS - Cup Playoffs\n\nPhiladelphia Union 1 - New England Revol
- ution 0
+SUMMARY:Nashville SC vs. New England Revolution
+DTSTART:20270304T010000Z
+DTEND:20270304T030000Z
+DTSTAMP:20270304T010000Z
+UID:MLS-MAT-000AIW
+DESCRIPTION:MLS - Regular Season\n\nNashville SC vs. New England Revolutio
+ n
+LOCATION:GEODIS Park\, Nashville\, TN
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Philadelphia Union vs. New England Revolution
+DTSTART:20270313T220000Z
+DTEND:20270314T000000Z
+DTSTAMP:20270313T220000Z
+UID:MLS-MAT-000AJF
+DESCRIPTION:MLS - Regular Season\n\nPhiladelphia Union vs. New England Rev
+ olution
 LOCATION:Subaru Park\, Chester\, PA
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Vancouver Whitecaps FC vs. New England Revolution
-DTSTART:20261219T020000Z
-DTEND:20261219T040000Z
-DTSTAMP:20261219T020000Z
-UID:MLS-MAT-000ABL
-DESCRIPTION:MLS - Cup Playoffs\n\nVancouver Whitecaps FC vs. New England R
- evolution
-LOCATION:BC Place\, Vancouver\, BC
+SUMMARY:Chicago Fire FC vs. New England Revolution
+DTSTART:20270404T000000Z
+DTEND:20270404T020000Z
+DTSTAMP:20270404T000000Z
+UID:MLS-MAT-000AKX
+DESCRIPTION:MLS - Regular Season\n\nChicago Fire FC vs. New England Revolu
+ tion
+LOCATION:Soldier Field\, Chicago\, IL
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:FC Cincinnati vs. New England Revolution
+DTSTART:20270410T230000Z
+DTEND:20270411T010000Z
+DTSTAMP:20270410T230000Z
+UID:MLS-MAT-000ALF
+DESCRIPTION:MLS - Regular Season\n\nFC Cincinnati vs. New England Revoluti
+ on
+LOCATION:TQL Stadium\, Cincinnati\, OH
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Toronto FC vs. New England Revolution
+DTSTART:20270424T190000Z
+DTEND:20270424T210000Z
+DTSTAMP:20270424T190000Z
+UID:MLS-MAT-000AMP
+DESCRIPTION:MLS - Regular Season\n\nToronto FC vs. New England Revolution
+LOCATION:BMO Field\, Toronto\, ON
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:New York Red Bulls vs. New England Revolution
+DTSTART:20270501T230000Z
+DTEND:20270502T010000Z
+DTSTAMP:20270501T230000Z
+UID:MLS-MAT-000AN1
+DESCRIPTION:MLS - Regular Season\n\nNew York Red Bulls vs. New England Rev
+ olution
+LOCATION:Sports Illustrated Stadium\, Harrison\, NJ
 END:VEVENT
 END:VCALENDAR

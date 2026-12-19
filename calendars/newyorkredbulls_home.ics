@@ -3,31 +3,75 @@ VERSION:2.0
 PRODID:mlscalendar.jeffsoftware.com
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALDESC:All New York Red Bulls_home fixtures for 2026\,2025 season
-X-WR-CALNAME:New York Red Bulls_home
+X-WR-CALDESC:All New York Red Bulls home fixtures for 2027 season
+X-WR-CALNAME:New York Red Bulls home
 URL:https://raw.githubusercontent.com/jbaranski/majorleaguesoccer-ical/ref
  s/heads/main/calendars/newyorkredbulls_home.ics
 X-MICROSOFT-CALSCALE:GREGORIAN
 X-PUBLISHED-TTL:PT6H
-X-WR-RELCALID:newyorkredbulls_home-2026\,2025
+X-WR-RELCALID:newyorkredbulls_home-2027
 BEGIN:VEVENT
-SUMMARY:New York Red Bulls* vs. FC Dallas
-DTSTART:20250521T233000Z
-DTEND:20250522T013000Z
-DTSTAMP:20250521T233000Z
-UID:MLS-MAT-00090Y
-DESCRIPTION:U.S. Open Cup\n\nNew York Red Bulls 2 (penalties: 4) - FC Dall
- as 2 (penalties: 3)
+SUMMARY:New York Red Bulls vs. Nashville SC
+DTSTART:20270227T190000Z
+DTEND:20270227T210000Z
+DTSTAMP:20270227T190000Z
+UID:MLS-MAT-000AIE
+DESCRIPTION:MLS - Regular Season\n\nNew York Red Bulls vs. Nashville SC
 LOCATION:Sports Illustrated Stadium\, Harrison\, NJ
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:New York Red Bulls* vs. FC Juárez
-DTSTART:20250807T233000Z
-DTEND:20250808T013000Z
-DTSTAMP:20250807T233000Z
-UID:MLS-MAT-0006KW
-DESCRIPTION:Leagues Cup\n\nNew York Red Bulls 1 (penalties: 5) - FC Juáre
- z 1 (penalties: 3)
+SUMMARY:New York Red Bulls vs. Atlanta United
+DTSTART:20270307T190000Z
+DTEND:20270307T210000Z
+DTSTAMP:20270307T190000Z
+UID:MLS-MAT-000AJC
+DESCRIPTION:MLS - Regular Season\n\nNew York Red Bulls vs. Atlanta United
+LOCATION:Sports Illustrated Stadium\, Harrison\, NJ
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:New York Red Bulls vs. Orlando City
+DTSTART:20270320T230000Z
+DTEND:20270321T010000Z
+DTSTAMP:20270320T230000Z
+UID:MLS-MAT-000AK0
+DESCRIPTION:MLS - Regular Season\n\nNew York Red Bulls vs. Orlando City
+LOCATION:Sports Illustrated Stadium\, Harrison\, NJ
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:New York Red Bulls vs. FC Cincinnati
+DTSTART:20270327T230000Z
+DTEND:20270328T010000Z
+DTSTAMP:20270327T230000Z
+UID:MLS-MAT-000AKB
+DESCRIPTION:MLS - Regular Season\n\nNew York Red Bulls vs. FC Cincinnati
+LOCATION:Sports Illustrated Stadium\, Harrison\, NJ
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:New York Red Bulls vs. CF Montreal
+DTSTART:20270407T230000Z
+DTEND:20270408T010000Z
+DTSTAMP:20270407T230000Z
+UID:MLS-MAT-000AL6
+DESCRIPTION:MLS - Regular Season\n\nNew York Red Bulls vs. CF Montreal
+LOCATION:Sports Illustrated Stadium\, Harrison\, NJ
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:New York Red Bulls vs. Chicago Fire FC
+DTSTART:20270424T230000Z
+DTEND:20270425T010000Z
+DTSTAMP:20270424T230000Z
+UID:MLS-MAT-000AMO
+DESCRIPTION:MLS - Regular Season\n\nNew York Red Bulls vs. Chicago Fire FC
+LOCATION:Sports Illustrated Stadium\, Harrison\, NJ
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:New York Red Bulls vs. New England Revolution
+DTSTART:20270501T230000Z
+DTEND:20270502T010000Z
+DTSTAMP:20270501T230000Z
+UID:MLS-MAT-000AN1
+DESCRIPTION:MLS - Regular Season\n\nNew York Red Bulls vs. New England Rev
+ olution
 LOCATION:Sports Illustrated Stadium\, Harrison\, NJ
 END:VEVENT
 END:VCALENDAR

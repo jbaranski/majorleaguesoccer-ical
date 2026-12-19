@@ -3,49 +3,76 @@ VERSION:2.0
 PRODID:mlscalendar.jeffsoftware.com
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALDESC:All New York Red Bulls_away fixtures for 2026\,2025 season
-X-WR-CALNAME:New York Red Bulls_away
+X-WR-CALDESC:All New York Red Bulls away fixtures for 2027 season
+X-WR-CALNAME:New York Red Bulls away
 URL:https://raw.githubusercontent.com/jbaranski/majorleaguesoccer-ical/ref
  s/heads/main/calendars/newyorkredbulls_away.ics
 X-MICROSOFT-CALSCALE:GREGORIAN
 X-PUBLISHED-TTL:PT6H
-X-WR-RELCALID:newyorkredbulls_away-2026\,2025
+X-WR-RELCALID:newyorkredbulls_away-2027
 BEGIN:VEVENT
-SUMMARY:Colorado Springs Switchbacks vs. New York Red Bulls*
-DTSTART:20250507T013000Z
-DTEND:20250507T033000Z
-DTSTAMP:20250507T013000Z
-UID:MLS-MAT-0006PS
-DESCRIPTION:U.S. Open Cup\n\nColorado Springs Switchbacks 1 - New York Red
-  Bulls 4
-LOCATION:Weidner Field\, Colorado Springs\, CO
+SUMMARY:D.C. United vs. New York Red Bulls
+DTSTART:20270221T180000Z
+DTEND:20270221T200000Z
+DTSTAMP:20270221T180000Z
+UID:MLS-MAT-000AI6
+DESCRIPTION:MLS - Regular Season\n\nD.C. United vs. New York Red Bulls
+LOCATION:Audi Field\, Washington D.C.
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Chivas de Guadalajara vs. New York Red Bulls*
-DTSTART:20250731T233000Z
-DTEND:20250801T013000Z
-DTSTAMP:20250731T233000Z
-UID:MLS-MAT-0006JX
-DESCRIPTION:Leagues Cup\n\nChivas de Guadalajara 0 - New York Red Bulls 1
-LOCATION:Sports Illustrated Stadium\, Harrison\, NJ
+SUMMARY:Inter Miami CF vs. New York Red Bulls
+DTSTART:20270314T000000Z
+DTEND:20270314T020000Z
+DTSTAMP:20270314T000000Z
+UID:MLS-MAT-000AJD
+DESCRIPTION:MLS - Regular Season\n\nInter Miami CF vs. New York Red Bulls
+LOCATION:Nu Stadium\, Miami\, FL
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Club de Fútbol Monterrey Rayados\, A.C.* vs. New York Red Bulls
-DTSTART:20250804T005500Z
-DTEND:20250804T025500Z
-DTSTAMP:20250804T005500Z
-UID:MLS-MAT-0006KD
-DESCRIPTION:Leagues Cup\n\nClub de Fútbol Monterrey Rayados\, A.C. 1 (pen
- alties: 5) - New York Red Bulls 1 (penalties: 3)
-LOCATION:TQL Stadium\, Cincinnati\, OH
+SUMMARY:Charlotte FC vs. New York Red Bulls
+DTSTART:20270403T230000Z
+DTEND:20270404T010000Z
+DTSTAMP:20270403T230000Z
+UID:MLS-MAT-000AKS
+DESCRIPTION:MLS - Regular Season\n\nCharlotte FC vs. New York Red Bulls
+LOCATION:Bank of America Stadium\, Charlotte\, NC
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Philadelphia Union* vs. New York Red Bulls
-DTSTART:20250814T013500Z
-DTEND:20250814T033500Z
-DTSTAMP:20250814T013500Z
-UID:MLS-MAT-000939
-DESCRIPTION:U.S. Open Cup\n\nPhiladelphia Union 3 - New York Red Bulls 2
+SUMMARY:Toronto FC vs. New York Red Bulls
+DTSTART:20270410T190000Z
+DTEND:20270410T210000Z
+DTSTAMP:20270410T190000Z
+UID:MLS-MAT-000ALI
+DESCRIPTION:MLS - Regular Season\n\nToronto FC vs. New York Red Bulls
+LOCATION:BMO Field\, Toronto\, ON
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Columbus Crew vs. New York Red Bulls
+DTSTART:20270417T230000Z
+DTEND:20270418T010000Z
+DTSTAMP:20270417T230000Z
+UID:MLS-MAT-000ALT
+DESCRIPTION:MLS - Regular Season\n\nColumbus Crew vs. New York Red Bulls
+LOCATION:ScottsMiracle-Gro Field\, Columbus\, OH
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Philadelphia Union vs. New York Red Bulls
+DTSTART:20270421T230000Z
+DTEND:20270422T010000Z
+DTSTAMP:20270421T230000Z
+UID:MLS-MAT-000AMB
+DESCRIPTION:MLS - Regular Season\n\nPhiladelphia Union vs. New York Red Bu
+ lls
 LOCATION:Subaru Park\, Chester\, PA
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:New York City FC vs. New York Red Bulls
+DTSTART:20270508T210000Z
+DTEND:20270508T230000Z
+DTSTAMP:20270508T210000Z
+UID:MLS-MAT-000ANH
+DESCRIPTION:MLS - Regular Season\n\nNew York City FC vs. New York Red Bull
+ s
+LOCATION:Yankee Stadium\, Bronx\, NY
 END:VEVENT
 END:VCALENDAR
