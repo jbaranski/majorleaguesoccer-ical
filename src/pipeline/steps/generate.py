@@ -4,7 +4,7 @@ from collections import defaultdict
 
 from src.football_calendar import FootballCalendar, FootballCalendarEvent
 from src.pipeline.context import CompetitionContext, CompetitionType
-from src.utils import competition_filenames, get_correct_team_name
+from src.utils import EXPECTED_TEAM_NAMES, competition_filenames, get_correct_team_name
 
 
 def generate_calendars(ctx: CompetitionContext) -> CompetitionContext:
@@ -29,6 +29,11 @@ def generate_calendars(ctx: CompetitionContext) -> CompetitionContext:
 
         for t_id, team_fixtures in fixtures_map.items():
             team_name = get_correct_team_name(ctx.teams[t_id])
+            if team_name not in EXPECTED_TEAM_NAMES:
+                raise ValueError(
+                    f"Unexpected team name {team_name!r} (add a TEAMS_FIX entry "
+                    "or update EXPECTED_TEAM_NAMES)"
+                )
             cal = FootballCalendar.to_football_calendar(
                 team_name,
                 season_years_str,

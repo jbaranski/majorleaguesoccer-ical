@@ -102,10 +102,9 @@ MLS_SEASONS="MLS-SEA-0002KB:2027,MLS-SEA-0001KA:2026" MLS_LEAGUE="MLS-COM-000001
 The application will:
 
 1. Fetch teams (from standings) and fixtures from the MLS Stats API
-2. Check every team name against `EXPECTED_TEAM_NAMES` in `src/utils.py` and stop before writing anything if one isn't there (see [Troubleshooting](#troubleshooting))
-3. Generate iCalendar (.ics) files for each team
-4. Save calendar files to `{OUTPUT_ROOT}/calendars/`
-5. Calendar files are named using the team name after `TEAMS_FIX` corrections (lowercased, spaces/punctuation removed)
+2. Generate iCalendar (.ics) files for each team, stopping before anything is written if a team name isn't in `EXPECTED_TEAM_NAMES` in `src/utils.py` (see [Troubleshooting](#troubleshooting))
+3. Save calendar files to `{OUTPUT_ROOT}/calendars/`
+4. Calendar files are named using the team name after `TEAMS_FIX` corrections (lowercased, spaces/punctuation removed)
    - Example: `dcunited.ics`, `intermiamicf.ics`
    - Each team also gets `_home.ics` and `_away.ics` variants
    - A master `mls.ics` contains all league fixtures deduplicated
@@ -120,9 +119,9 @@ src/
   pipeline/
     context.py          # CompetitionContext frozen dataclass + CompetitionType enum
     steps/
-      fetch_teams.py    # Fetches teams via the data provider; checks names against EXPECTED_TEAM_NAMES
+      fetch_teams.py    # Fetches teams via the data provider
       fetch_fixtures.py # Fetches fixtures via the data provider
-      generate.py       # Generates FootballCalendar objects
+      generate.py       # Generates FootballCalendar objects; checks team names against EXPECTED_TEAM_NAMES
       write.py          # Writes .ics files to disk
       aggregate.py      # International calendar aggregation (currently disabled)
   providers/
@@ -179,7 +178,7 @@ If you see `AssertionError`, check that all required environment variables are s
 `got 0` usually means none of the seasons in `MLS_SEASONS` has standings yet. That happens at the start of a new season: keep the previous season in `MLS_SEASONS` so its standings supply the team list. For the 2027 sprint season no standings are available yet, so `MLS_SEASONS` includes 2026 (`MLS-SEA-0002KB:2027,MLS-SEA-0001KA:2026`). Remove 2026 once the 2027 standings are published, or 2026 fixtures will stay in the calendars.
 
 ### Unexpected team names
-`Unexpected team names (add a TEAMS_FIX entry or update EXPECTED_TEAM_NAMES): 'Red Bull New York' -> redbullnewyork.ics` means the API returned a team name that, after `TEAMS_FIX` corrections, isn't one of the 30 names we publish calendars for. The run stops before writing any files.
+`Unexpected team name 'Red Bull New York' (add a TEAMS_FIX entry or update EXPECTED_TEAM_NAMES)` means the API returned a team name that, after `TEAMS_FIX` corrections, isn't one of the 30 names we publish calendars for. The run stops before writing any files.
 
 - **The API renamed a team:** add a `TEAMS_FIX` entry in `src/utils.py` mapping the new name back to the existing one, so the calendar URL people subscribed to keeps updating
 - **A team was added, or you are deliberately renaming a calendar:** add the name to `EXPECTED_TEAM_NAMES`, and update the team lists in `README.md` and `client/src/app/home/home.component.ts`. Renaming changes the `.ics` URL, so existing subscribers stop getting updates
