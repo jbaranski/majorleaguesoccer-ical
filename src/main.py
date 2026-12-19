@@ -47,7 +47,7 @@ if not MLS_LEAGUE_COMPETITIONS:
         "MLS_LEAGUE_COMPETITIONS is empty — no league fixtures will be fetched"
     )
 
-pipeline = [fetch_teams, fetch_fixtures, generate_calendars, write_calendars]
+pipeline = [fetch_fixtures, fetch_teams, generate_calendars, write_calendars]
 
 
 def run_pipeline(

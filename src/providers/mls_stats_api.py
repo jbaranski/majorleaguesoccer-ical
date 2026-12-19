@@ -7,32 +7,6 @@ import requests
 class MLSStatsAPIProvider:
     """Data provider that fetches data from the MLS Stats API."""
 
-    def get_teams(
-        self,
-        competition_id: str,
-        seasons: tuple[tuple[str, str], ...],
-    ) -> dict[str, str]:
-        """Fetch teams from the MLS Stats API standings endpoint."""
-        teams: dict[str, str] = {}
-        for season_id, season_year in seasons:
-            url = (
-                f"https://stats-api.mlssoccer.com/competitions/{competition_id}"
-                f"/seasons/{season_id}/standings"
-            )
-            response = requests.get(url)
-            if response.status_code != 200:
-                logging.warning(
-                    f"Standings not available yet: {season_id} ({season_year})"
-                )
-                continue
-            entries = response.json().get("tables")[0].get("entries")
-            for team in entries:
-                teams[team.get("team_id") or team.get("club_id")] = team.get(
-                    "team"
-                ) or team.get("club")
-
-        return teams
-
     def get_fixtures(
         self,
         seasons: tuple[tuple[str, str], ...],

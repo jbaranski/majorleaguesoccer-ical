@@ -10,10 +10,48 @@ TEAMS_FIX = {
     "Minnesota United FC": "Minnesota United",
     "San Diego Football Club": "San Diego FC",
     "New York City Football Club": "New York City FC",
+    "Red Bull New York": "New York Red Bulls",
 
     "Curaçao": "Curacao",
     "Türkiye": "Turkiye"
 }
+
+# Canonical (post-TEAMS_FIX) names of the league's teams. A team calendar file is
+# only written for these; anything else means the API renamed a team and the
+# subscribed URL would silently stop updating. Keep in sync with README.md and
+# client/src/app/home/home.component.ts.
+EXPECTED_TEAM_NAMES: frozenset[str] = frozenset({
+    "Atlanta United",
+    "Austin FC",
+    "CF Montreal",
+    "Charlotte FC",
+    "Chicago Fire FC",
+    "Colorado Rapids",
+    "Columbus Crew",
+    "D.C. United",
+    "FC Cincinnati",
+    "FC Dallas",
+    "Houston Dynamo FC",
+    "Inter Miami CF",
+    "LA Galaxy",
+    "Los Angeles FC",
+    "Minnesota United",
+    "Nashville SC",
+    "New England Revolution",
+    "New York City FC",
+    "New York Red Bulls",
+    "Orlando City",
+    "Philadelphia Union",
+    "Portland Timbers",
+    "Real Salt Lake",
+    "San Diego FC",
+    "San Jose Earthquakes",
+    "Seattle Sounders FC",
+    "Sporting Kansas City",
+    "St. Louis City SC",
+    "Toronto FC",
+    "Vancouver Whitecaps FC",
+})
 
 # Master calendar filename stems each competition's fixtures are written to.
 COMPETITION_FILENAME_MAP: dict[str, tuple[str, ...]] = {

@@ -30,12 +30,12 @@ The following environment variables are required to run the application:
 
 ### Required Variables
 
-- **SEASONS**: Comma-separated list of season ID and year pairs in the format `season_id:season_year,season_id:season_year`
-  - Example: `MLS-SEA-0001KA:2026,MLS-SEA-0001K9:2025`
+- **MLS_SEASONS**: Comma-separated list of season ID and year pairs in the format `season_id:season_year,season_id:season_year`
+  - Example: `MLS-SEA-0002KB:2027`
   - This tells the app which MLS season(s) to fetch data for
   - Determine season dates by `curl -X GET https://stats-api.mlssoccer.com/competitions/MLS-COM-000001/seasons | jq .`
 
-- **LEAGUE**: The league ID for the MLS API
+- **MLS_LEAGUE**: The league ID for the MLS API
   - Determine league IDs by `curl -X GET  https://stats-api.mlssoccer.com/competitions  | jq .`
   - It's `MLS-COM-000001`
 
@@ -48,16 +48,14 @@ The following environment variables are required to run the application:
 - **LOG_LEVEL**: Set to `DEBUG` for verbose logging, otherwise defaults to `INFO`
   - Example: `DEBUG` or `INFO`
 
-- **NUM_TEAMS_EXPECTED**: Expected number of teams in the league (defaults to 30)
+- **MLS_NUM_TEAMS_EXPECTED**: Expected number of teams in the league (defaults to 30)
   - Example: `30`
 
-- **MLS_EXCLUDED_COMPETITIONS**: Comma-separated list of competition IDs to exclude from the main league calendar
-  - Use `MLS-COM-000003,MLS-COM-000004,MLS-COM-000005,MLS-COM-00002X,MLS-COM-00002R`
-  - These are non-MLS competitions (e.g. US Open Cup, Leagues Cup) that appear in the fixture feed but should not be in league calendars
+- **MLS_LEAGUE_COMPETITIONS**: Comma-separated list of competition IDs to include in the league calendars
+  - Use `MLS-COM-000001,MLS-COM-000002,MLS-COM-000005,MLS-COM-000006,MLS-COM-000007,MLS-COM-00000K,MLS-COM-00002S,MLS-COM-00002U,MLS-COM-00002V,MLS-COM-000034`
   - `curl -X GET  https://stats-api.mlssoccer.com/competitions  | jq .` to see what they mean
-  - Note: This was previously called `EXCLUDED_COMPETITIONS`
 
-- **INTERNATIONAL_COMPETITIONS**: Comma-separated list of competition IDs for which separate international calendars should be generated
+- **MLS_INTERNATIONAL_COMPETITIONS**: Comma-separated list of competition IDs for which separate international calendars should be generated
   - Example: `MLS-COM-00002W,MLS-COM-00002Z,MLS-COM-000030,MLS-COM-000035`
   - Each competition ID listed here will produce its own set of per-team `.ics` files plus a master competition `.ics`
   - These competitions are also automatically excluded from the main league calendar
@@ -70,13 +68,13 @@ You can set environment variables either by exporting them in your shell session
 #### Using export (Linux/macOS)
 
 ```bash
-export SEASONS="MLS-SEA-0001KA:2026,MLS-SEA-0001K9:2025"
-export LEAGUE="MLS-COM-000001"
+export MLS_SEASONS="MLS-SEA-0002KB:2027"
+export MLS_LEAGUE="MLS-COM-000001"
 export OUTPUT_ROOT="."
 export LOG_LEVEL="DEBUG"
-export NUM_TEAMS_EXPECTED="30"
-export MLS_EXCLUDED_COMPETITIONS="MLS-COM-000003,MLS-COM-000004,MLS-COM-000005,MLS-COM-00002X,MLS-COM-00002R"
-export INTERNATIONAL_COMPETITIONS="MLS-COM-00002W,MLS-COM-00002Z,MLS-COM-000030,MLS-COM-000035"
+export MLS_NUM_TEAMS_EXPECTED="30"
+export MLS_LEAGUE_COMPETITIONS="MLS-COM-000001,MLS-COM-000002,MLS-COM-000005,MLS-COM-000006,MLS-COM-000007,MLS-COM-00000K,MLS-COM-00002S,MLS-COM-00002U,MLS-COM-00002V,MLS-COM-000034"
+export MLS_INTERNATIONAL_COMPETITIONS="MLS-COM-00002W,MLS-COM-00002Z,MLS-COM-000030,MLS-COM-000035"
 ```
 
 These will persist for your current shell session.
@@ -98,14 +96,14 @@ pipenv run python -m src.main
 ### With environment variables inline
 
 ```bash
-SEASONS="MLS-SEA-0001KA:2026,MLS-SEA-0001K9:2025" LEAGUE="MLS-COM-000001" OUTPUT_ROOT="." LOG_LEVEL="DEBUG" NUM_TEAMS_EXPECTED="30" MLS_EXCLUDED_COMPETITIONS="MLS-COM-000003,MLS-COM-000004,MLS-COM-000005,MLS-COM-00002X,MLS-COM-00002R" INTERNATIONAL_COMPETITIONS="MLS-COM-00002W,MLS-COM-00002Z,MLS-COM-000030,MLS-COM-000035" python -m src.main
+MLS_SEASONS="MLS-SEA-0002KB:2027" MLS_LEAGUE="MLS-COM-000001" OUTPUT_ROOT="." LOG_LEVEL="DEBUG" MLS_NUM_TEAMS_EXPECTED="30" MLS_LEAGUE_COMPETITIONS="MLS-COM-000001,MLS-COM-000002,MLS-COM-000005,MLS-COM-000006,MLS-COM-000007,MLS-COM-00000K,MLS-COM-00002S,MLS-COM-00002U,MLS-COM-00002V,MLS-COM-000034" MLS_INTERNATIONAL_COMPETITIONS="MLS-COM-00002W,MLS-COM-00002Z,MLS-COM-000030,MLS-COM-000035" python -m src.main
 ```
 
 ## Output
 
 The application will:
 
-1. Fetch team standings and fixtures from the MLS Stats API
+1. Fetch fixtures from the MLS Stats API and take the teams from them
 2. Generate iCalendar (.ics) files for each team and each configured international competition
 3. Save calendar files to `{OUTPUT_ROOT}/calendars/`
 4. League calendar files are named using the team name (lowercased, spaces/punctuation removed)
@@ -166,16 +164,19 @@ pipenv requirements > requirements.txt
 
 1. Use `LOG_LEVEL=DEBUG` to see detailed logging output
 2. The application validates that all required environment variables are set before running
-3. Season standings must be available in the API before that season can be processed
+3. A season's fixtures must be available in the API before that season can be processed
 4. Always regenerate `requirements.txt` after updating dependencies in Pipfile
 
 ## Troubleshooting
 
 ### Missing environment variables
 If you see `AssertionError`, check that all required environment variables are set:
-- SEASONS
-- LEAGUE
+- MLS_SEASONS
+- MLS_LEAGUE
 - OUTPUT_ROOT
 
 ### Incorrect number of teams
-Adjust `NUM_TEAMS_EXPECTED` to match the actual number of teams in the league for your season. For the 2026 season no standings are available yet, so to determine all the MLS teams we have to call and fetch the 2025 standings. We will remove that once the 2026 seasons become available.
+Adjust `MLS_NUM_TEAMS_EXPECTED` to match the actual number of teams in the league for your season.
+
+### Unexpected team name
+The API renamed a team. Add a `TEAMS_FIX` entry in `src/utils.py` mapping it back to the name in `EXPECTED_TEAM_NAMES`, so the existing calendar URL keeps updating.
